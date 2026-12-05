@@ -1,0 +1,43 @@
+name: 发布到 npm
+# 文档：https://docs.npmjs.com/trusted-publishers
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write # 用于 npm provenance
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3.2.0
+        with:
+          runtime: node@26
+          cache: true
+
+      - name: 安装依赖
+        run: pnpm install --frozen-lockfile
+
+      - name: 检查代码
+        run: pnpm run lint
+
+      - name: 构建
+        run: pnpm run build
+
+      # 测试里包含版本号检查：三个包版本一致，且与 tag 一致（读取 GITHUB_REF_NAME）
+      - name: 测试
+        run: pnpm run test
+
+      - name: 发布
+        run: pnpm --recursive publish --access public --no-git-checks --provenance

@@ -1,0 +1,28 @@
+{
+	"name": "@vocawiki/tsconfig",
+	"version": "0.1.1",
+	"description": "Vocawiki 共享的 TypeScript 配置",
+	"keywords": [
+		"tsconfig",
+		"typescript",
+		"config"
+	],
+	"license": "MIT",
+	"type": "module",
+	"files": [
+		"base.json"
+	],
+	"exports": {
+		"./base": "./base.json",
+		"./base.json": "./base.json"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/vocawiki/project-configs.git",
+		"directory": "packages/tsconfig"
+	},
+	"publishConfig": {
+		"access": "public",
+		"provenance": true
+	}
+}

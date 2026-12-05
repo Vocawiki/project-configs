@@ -1,0 +1,57 @@
+{
+	"name": "@vocawiki/oxlint-config",
+	"version": "0.1.1",
+	"description": "Vocawiki 共享的 Oxlint 检查配置",
+	"keywords": [
+		"oxlint",
+		"linter",
+		"config"
+	],
+	"license": "MIT",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./index.ts",
+			"default": "./dist/index.js"
+		},
+		"./react": {
+			"types": "./react.ts",
+			"default": "./dist/react.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsdown"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/vocawiki/project-configs.git",
+		"directory": "packages/oxlint-config"
+	},
+	"publishConfig": {
+		"access": "public",
+		"provenance": true,
+		"exports": {
+			".": {
+				"types": "./dist/index.d.ts",
+				"import": "./dist/index.js"
+			},
+			"./react": {
+				"types": "./dist/react.d.ts",
+				"import": "./dist/react.js"
+			}
+		}
+	},
+	"peerDependencies": {
+		"oxlint": "catalog:"
+	},
+	"devDependencies": {
+		"@vocawiki/tsconfig": "workspace:*",
+		"oxlint": "catalog:",
+		"tsdown": "catalog:",
+		"type-fest": "catalog:",
+		"typescript": "catalog:"
+	}
+}

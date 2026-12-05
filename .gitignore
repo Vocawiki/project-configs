@@ -1,0 +1,74 @@
+# dependencies
+node_modules
+
+# output
+dist
+.turbo
+*.tgz
+
+# caches
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+
+# env
+.env
+.env.*
+!.env.example
+
+# temp
+temp
+
+# AI
+.adal/
+.agents/
+.aider-desk/
+.augment/
+.autohand/
+.bob/
+.claude/
+.codeartsdoer/
+.codebuddy/
+.codemaker/
+.codestudio/
+.commandcode/
+.continue/
+.cortex/
+.crush/
+.devin/
+.forge/
+.goose/
+.grok/
+.hermes/
+.iflow/
+.inferencesh/
+.jazz/
+.junie/
+.kimchi/
+.kiro/
+.kode/
+.lingma/
+.mcpjam/
+.minimax/
+.moxby/
+.mux/
+.neovate/
+.ona/
+.openhands/
+.pochi/
+.posit/
+.qoder/
+.qwen/
+.reasonix/
+.roo/
+.rovodev/
+.tabnine/
+.terramind/
+.tinycloud/
+.trae/
+.vibe/
+.windsurf/
+.workbuddy/
+.zcode/
+.zencoder/
