@@ -1,7 +1,7 @@
 {
 	"name": "@vocawiki/oxfmt-config",
 	"version": "0.1.1",
-	"description": "Vocawiki 共享的 Oxfmt 格式化配置",
+	"description": "Vocawiki项目共享的Oxfmt配置",
 	"keywords": [
 		"oxfmt",
 		"formatter",
@@ -10,10 +10,7 @@
 	"license": "MIT",
 	"type": "module",
 	"exports": {
-		".": {
-			"types": "./index.ts",
-			"default": "./dist/index.js"
-		}
+		".": "./index.ts"
 	},
 	"files": [
 		"dist"
@@ -23,18 +20,16 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/vocawiki/project-configs.git",
+		"url": "git+https://github.com/Vocawiki/project-configs.git",
 		"directory": "packages/oxfmt-config"
 	},
 	"publishConfig": {
 		"access": "public",
 		"provenance": true,
-		"main": "./dist/index.js",
-		"types": "./dist/index.d.ts",
 		"exports": {
 			".": {
-				"types": "./dist/index.d.ts",
-				"import": "./dist/index.js"
+				"import": "./dist/index.js",
+				"types": "./dist/index.d.ts"
 			}
 		}
 	},

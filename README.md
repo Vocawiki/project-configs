@@ -117,7 +117,7 @@ pnpm check       # 依次执行 fmt → lint → build → test
 
 ### 包的入口指向
 
-遵循 [Turborepo 的推荐](https://turborepo.dev/docs/guides/tools/typescript#creating-entrypoints-to-the-package)，`packages/*/package.json` 的 `exports.*.types` 指向包的源码（`index.ts`、`react.ts`），这样你的编辑器就能始终与代码中的最新接口保持同步；发布时由 `publishConfig` 覆盖为对应的 `dist/*.js` 与 `dist/*.d.ts`。
+遵循 [Turborepo 的推荐](https://turborepo.dev/docs/guides/tools/typescript#creating-entrypoints-to-the-package)，将 `packages/*/package.json` 的 `exports.*` 或 `exports.*.types` 指向包的源码（`index.ts`、`react.ts`），这样你的编辑器就能始终与代码中的最新接口保持同步；发布时由 `publishConfig` 覆盖为对应的 `dist/*.js` 与 `dist/*.d.ts`。
 
 示例：
 

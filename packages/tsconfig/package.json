@@ -1,7 +1,7 @@
 {
 	"name": "@vocawiki/tsconfig",
 	"version": "0.1.1",
-	"description": "Vocawiki 共享的 TypeScript 配置",
+	"description": "Vocawiki项目共享的TypeScript配置",
 	"keywords": [
 		"tsconfig",
 		"typescript",
@@ -18,7 +18,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/vocawiki/project-configs.git",
+		"url": "git+https://github.com/Vocawiki/project-configs.git",
 		"directory": "packages/tsconfig"
 	},
 	"publishConfig": {

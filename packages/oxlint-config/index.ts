@@ -1,8 +1,10 @@
+// oxlint-disable import/extensions -- oxlint.config.ts 的解析器要求必须使用后缀
+
 import type { OxlintConfig } from 'oxlint'
 
-import type { KnownRuleMap } from './types'
+import type { KnownRuleMap } from './types.ts'
 
-export type { KnownRuleMap } from './types'
+export type { KnownRuleMap } from './types.ts'
 
 const ERROR = 'error' as const
 const OFF = 'off' as const
