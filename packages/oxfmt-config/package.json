@@ -1,6 +1,6 @@
 {
 	"name": "@vocawiki/oxfmt-config",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Vocawiki项目共享的Oxfmt配置",
 	"keywords": [
 		"oxfmt",

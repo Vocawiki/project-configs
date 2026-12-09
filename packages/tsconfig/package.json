@@ -1,6 +1,6 @@
 {
 	"name": "@vocawiki/tsconfig",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Vocawiki项目共享的TypeScript配置",
 	"keywords": [
 		"tsconfig",
